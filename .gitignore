@@ -1,0 +1,16 @@
+# Maven build artifacts
+target/
+
+# ObjectDB database files (generated at runtime)
+db/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
