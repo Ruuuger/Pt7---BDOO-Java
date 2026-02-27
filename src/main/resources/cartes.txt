@@ -1,0 +1,36 @@
+# Fitxer de dades de mostra per a Poly-Deck Engine
+# Format dels camps separats per |:
+#
+# CRIATURA|nom|descripcio|raresa|edicio|blanc|blau|negre|vermell|verd|incolor|forca|resistencia|tipusCriatura|vola
+# TERRA   |nom|descripcio|raresa|edicio|blanc|blau|negre|vermell|verd|incolor|produccio|esBasica
+# ENCANTERI|nom|descripcio|raresa|edicio|blanc|blau|negre|vermell|verd|incolor|tipus|esInstantani
+#
+# Valors de raresa: COMUNA, INFREQÜENT, RARA, MITICA
+# Valors de produccio: BLANC, BLAU, NEGRE, VERMELL, VERD, INCOLOR
+
+# ---- CRIATURES ----
+CRIATURA|Angel Custodi|Criatura alada que protegeix els aliats|RARA|Alpha|3|0|0|0|0|0|4|4|Angel|true
+CRIATURA|Drac Infernal|Drac poderós que causa terror als rivals|MITICA|Beta|0|0|3|3|0|0|6|6|Drac|true
+CRIATURA|Vampir de la Nit|Vampir que drena la vida dels enemics|INFREQÜENT|Innistrad|0|0|2|0|0|1|2|3|Vampir|false
+CRIATURA|Àguila Celestial|Àguila ràpida com el llamp|COMUNA|Khans|1|0|0|0|0|0|2|2|Ocell|true
+CRIATURA|Lich Senyor|Senyor dels morts, indestructible|MITICA|Zendikar|0|0|4|0|0|3|5|5|Zombie|false
+CRIATURA|Serp de Mar|Criatura marina immensa|RARA|Ixalan|0|3|0|0|0|0|5|5|Serp|false
+CRIATURA|Fènix de Foc|Ressuscita cada torn|RARA|Theros|0|0|0|3|0|0|4|2|Fènix|true
+CRIATURA|Sylvan Guardià|Protegeix el bosc sagrat|INFREQÜENT|Eldraine|0|0|0|0|3|0|3|4|Elf|false
+
+# ---- TERRES ----
+TERRA|Plana|Terra bàsica que genera mana blanc|COMUNA|Alpha|0|0|0|0|0|0|BLANC|true
+TERRA|Illa|Terra bàsica que genera mana blau|COMUNA|Alpha|0|0|0|0|0|0|BLAU|true
+TERRA|Aiguamoll|Terra no bàsica que genera qualsevol mana|INFREQÜENT|Beta|0|0|0|0|0|0|INCOLOR|false
+TERRA|Muntanya|Terra bàsica que genera mana vermell|COMUNA|Alpha|0|0|0|0|0|0|VERMELL|true
+TERRA|Pantà|Terra bàsica que genera mana negre|COMUNA|Alpha|0|0|0|0|0|0|NEGRE|true
+TERRA|Bosc|Terra bàsica que genera mana verd|COMUNA|Alpha|0|0|0|0|0|0|VERD|true
+
+# ---- ENCANTERIS ----
+ENCANTERI|Tormenta de Llamps|Causa 3 de dany a qualsevol objectiu|INFREQÜENT|Alpha|0|0|0|2|0|0|Danys|true
+ENCANTERI|Contraencanteri|Cancel·la qualsevol encanteri|INFREQÜENT|Alpha|0|2|0|0|0|0|Control|true
+ENCANTERI|Draga les Tenebres|Recerca una criatura al cementiri|RARA|Innistrad|0|0|3|0|0|0|Necromancia|false
+ENCANTERI|Gran Resolució|Destrueix tots els permanents|MITICA|Theros|4|0|0|0|0|5|Destrucció|false
+ENCANTERI|Onada de Poder|Fa +5/+5 a totes les teves criatures|RARA|Zendikar|0|0|0|0|0|4|Potenciador|false
+ENCANTERI|Pols de Fades|Torna una criatura a la ma del seu propietari|COMUNA|Eldraine|0|0|0|0|0|4|Retorn|true
+ENCANTERI|Invocació Obscura|Crea 3 fitxes de zombis|RARA|Innistrad|0|0|2|0|0|5|Invocació|false

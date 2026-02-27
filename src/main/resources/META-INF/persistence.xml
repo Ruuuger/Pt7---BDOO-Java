@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
+             http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd"
+             version="2.2">
+
+    <persistence-unit name="polydeckPU" transaction-type="RESOURCE_LOCAL">
+        <provider>com.objectdb.jpa.Provider</provider>
+
+        <class>entitats.Carta</class>
+        <class>entitats.Criatura</class>
+        <class>entitats.Terra</class>
+        <class>entitats.Encanteri</class>
+        <class>entitats.CostMana</class>
+        <class>entitats.Mazo</class>
+        <class>entitats.Jugador</class>
+
+        <properties>
+            <property name="javax.persistence.jdbc.url" value="db/polydeck.odb"/>
+        </properties>
+    </persistence-unit>
+
+</persistence>
